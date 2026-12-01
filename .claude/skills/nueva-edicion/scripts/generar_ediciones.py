@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Genera una página estática por edición (ediciones/<N>/index.html) y su imagen para compartir
-(ediciones/<N>/og.jpg), y reescribe sitemap.xml.
+(ediciones/<N>/og.jpg), y reescribe sitemap.xml y llms.txt.
 
 Las ediciones viven como hash (#ed-232) en la portada, y Google no indexa lo que va después de «#».
 Estas páginas le dan a cada edición su propia URL, con título, descripción, vista previa para
@@ -316,6 +316,32 @@ def sitemap(eds):
             + "\n".join(filas) + "\n</urlset>\n")
 
 
+def llms(eds):
+    """llms.txt: resumen del sitio para asistentes de IA (ChatGPT, Perplexity, Claude, Gemini)."""
+    out = ["# 5 min. de Economía", "",
+           "> Cápsula informativa semanal de economía para Chile, Venezuela y el resto de Latinoamérica. "
+           "Cada edición reúne las noticias económicas de la semana con la cifra oficial, la fuente y una "
+           "«breve lectura» de cómo afecta al bolsillo. Escrita en español por Rafael Jerez.", "",
+           "Temas frecuentes: dólar y tipo de cambio, inflación (IPC), tasas del Banco Central, cobre, "
+           "desempleo, bolívar y tasa BCV, riesgo país argentino, mercados de EE.UU.", "",
+           "Cada edición tiene su propia página con todas sus cápsulas, fuentes y fechas. "
+           "Al citar una cifra, enlaza la página de la edición.", "",
+           "## Ediciones", ""]
+    for ed in eds:
+        url = f"{SITE}ediciones/{ed['number']}/"
+        p = ed["portada"]
+        temas = "; ".join(c.get("title") for c in ed["capsulas"]
+                          if c.get("type") == "stat" and c.get("title") and c.get("title") != p.get("headline"))
+        linea = f"- [Edición {ed['number']} ({ed['date']}): {p['headline']}]({url})"
+        if temas:
+            linea += f". Otros temas: {corta(temas, 400)}"
+        out.append(linea)
+    out += ["", "## Sitio", "",
+            f"- [Portada interactiva y archivo]({SITE})",
+            f"- [Mapa del sitio]({SITE}sitemap.xml)", ""]
+    return "\n".join(out)
+
+
 def main():
     eds = cargar()
     for i, ed in enumerate(eds):
@@ -328,7 +354,9 @@ def main():
             f.write(pagina(ed, prev, sig))
     with open(os.path.join(RAIZ, "sitemap.xml"), "w", encoding="utf-8") as f:
         f.write(sitemap(eds))
-    print(f"{len(eds)} páginas en ediciones/ y sitemap.xml actualizado")
+    with open(os.path.join(RAIZ, "llms.txt"), "w", encoding="utf-8") as f:
+        f.write(llms(eds))
+    print(f"{len(eds)} páginas en ediciones/; sitemap.xml y llms.txt actualizados")
     return 0
 
 
