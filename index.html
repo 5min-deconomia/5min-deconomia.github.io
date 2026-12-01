@@ -24,8 +24,10 @@
 <meta name="twitter:title" content="5 min. de Economía — La economía, explicada en el tiempo que dura tu café">
 <meta name="twitter:description" content="Una cápsula informativa de economía para Chile, Venezuela y el resto de Latinoamérica. El dato que importa, la cifra exacta y por qué te afecta — en cinco minutos.">
 <meta name="twitter:image" content="https://5min-deconomia.github.io/5min-economia-og.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,900;1,600;1,700&family=Space+Grotesk:wght@400;500;600;700&display=swap">
 <style>
-  @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,900;1,600;1,700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
 
   :root{
     --wine:#5C0E17;
@@ -761,12 +763,10 @@
     .cta-row .btn{ padding:13px 20px; }
     .glass-signature{ display:none; }
     .dateline{ margin-top:28px; padding:14px 0; }
-    /* indicadores: franja que se desliza de lado en vez de una grilla alta */
+    /* indicadores: grilla compacta de 2 columnas, todos a la vista (sin carrusel escondido) */
     .ind-strip{ padding:14px 0 10px; }
-    .ind-grid{ display:flex; gap:10px; overflow-x:auto; scroll-snap-type:x mandatory; -webkit-overflow-scrolling:touch; padding-bottom:6px; margin-right:-20px; padding-right:20px; scrollbar-width:none; }
-    .ind-grid::-webkit-scrollbar{ display:none; }
-    .ind-grid .ind{ flex:0 0 auto; min-width:42%; scroll-snap-align:start; }
-    .ind-grid .ind:last-child:nth-child(odd){ grid-column:auto; }
+    .ind-grid{ gap:10px 8px; }
+    .ind{ padding:2px 10px; }
     .ind .v{ font-size:21px; }
   }
 
@@ -849,6 +849,8 @@
       "@id": "https://5min-deconomia.github.io/#org",
       "name": "5 min. de Economía",
       "url": "https://5min-deconomia.github.io/",
+      "description": "Cápsula informativa semanal de economía para Chile, Venezuela y el resto de Latinoamérica: el dato que importa, la cifra exacta, su fuente y por qué te afecta.",
+      "inLanguage": "es",
       "logo": "https://5min-deconomia.github.io/5min-economia-og.png",
       "sameAs": [
         "https://www.instagram.com/5min.deconomia/",
