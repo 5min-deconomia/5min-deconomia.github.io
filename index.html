@@ -786,17 +786,27 @@
   }
 
   /* Titular de la semana en la portada principal: en celular y tablet la noticia se ve sin bajar */
-  .hero-lead{ display:none; }
+  /* En computador la tarjeta ocupa la columna derecha en lugar del reloj de arena (que vuelve si no hay titular) */
+  .hero-lead{ display:none; padding:16px 18px; border:1px solid var(--brass-dim); border-left:3px solid var(--brass); background:rgba(21,16,16,0.35); color:var(--parchment); text-decoration:none; border-radius:2px; transition:border-color .2s ease; }
+  .hero-lead:hover, .hero-lead:focus-visible{ border-color:var(--brass); }
+  .hero-lead span{ display:block; }
+  .hl-kicker{ font-size:11px; letter-spacing:0.16em; text-transform:uppercase; color:var(--brass); }
+  .hl-title{ font-family:'Playfair Display',Georgia,serif; font-weight:700; font-size:21px; line-height:1.25; margin-top:6px; }
+  .hl-stat{ margin-top:8px; font-family:'Playfair Display',Georgia,serif; font-size:26px; color:var(--coral); }
+  .hl-stat i{ font-style:normal; font-size:20px; font-family:'Space Grotesk',system-ui,sans-serif; }
+  .hl-more{ margin-top:8px; font-size:13px; font-weight:600; color:var(--brass); }
+  @media (min-width:861px){
+    .hero-lead-aside:not([hidden]){ display:block; align-self:center; width:clamp(280px,27vw,340px); padding:26px 26px 24px; }
+    .hero-lead-aside:not([hidden]) + .glass-signature{ display:none; }
+    .hero-lead-aside .hl-kicker{ font-size:12px; }
+    .hero-lead-aside .hl-title{ font-size:clamp(22px,2.1vw,27px); margin-top:10px; }
+    .hero-lead-aside .hl-stat{ font-size:44px; line-height:1; margin-top:16px; }
+    .hero-lead-aside .hl-stat i{ font-size:28px; }
+    .hero-lead-aside .hl-more{ margin-top:16px; font-size:14px; }
+  }
   @media (max-width:860px){
-    .hero-lead:not([hidden]){ display:block; margin-top:20px; padding:16px 18px; border:1px solid var(--brass-dim); border-left:3px solid var(--brass); background:rgba(21,16,16,0.35); color:var(--parchment); text-decoration:none; border-radius:2px; }
-    .hero-lead:hover, .hero-lead:focus-visible{ border-color:var(--brass); }
-    .hero-lead span{ display:block; }
-    .hl-kicker{ font-size:11px; letter-spacing:0.16em; text-transform:uppercase; color:var(--brass); }
-    .hl-title{ font-family:'Playfair Display',Georgia,serif; font-weight:700; font-size:21px; line-height:1.25; margin-top:6px; }
-    .hl-stat{ margin-top:8px; font-family:'Playfair Display',Georgia,serif; font-size:26px; color:var(--coral); }
-    .hl-stat i{ font-style:normal; font-size:20px; font-family:'Space Grotesk',system-ui,sans-serif; }
+    .hero-lead:not([hidden]):not(.hero-lead-aside){ display:block; margin-top:20px; }
     .glass-signature{ display:none; }
-    .hl-more{ margin-top:8px; font-size:13px; font-weight:600; color:var(--brass); }
     /* el titular ya invita a leer: el texto de apoyo y el segundo botón sobran aquí */
     .hero-support, .cta-row .btn-ghost{ display:none; }
     .cta-row{ margin-top:18px; }
@@ -928,7 +938,7 @@
 
         <div class="rule-thin"></div>
         <p class="tagline">La economía, explicada en el tiempo que dura tu café.</p>
-        <a class="hero-lead" id="hero-lead" href="#portada" hidden></a>
+        <a class="hero-lead" id="hero-lead" href="#portada"><span class="hl-kicker">Edición N.º 232 · Chile</span><span class="hl-title">El desempleo llega a 10%, su nivel más alto en cinco años</span><span class="hl-stat"><b>10%</b> <i aria-hidden="true">↑</i></span><span class="hl-more">Leer la edición →</span></a>
         <p class="hero-support">Una cápsula informativa — el dato que importa, la cifra exacta y por qué te afecta. Chile, Venezuela y el resto de Latinoamérica, leído en cinco minutos.</p>
 
         <div class="cta-row">
@@ -937,6 +947,7 @@
         </div>
       </div>
 
+      <a class="hero-lead hero-lead-aside" id="hero-lead-aside" href="#portada"><span class="hl-kicker">Edición N.º 232 · Chile</span><span class="hl-title">El desempleo llega a 10%, su nivel más alto en cinco años</span><span class="hl-stat"><b>10%</b> <i aria-hidden="true">↑</i></span><span class="hl-more">Leer la edición →</span></a>
       <div class="glass-signature" aria-hidden="true">
         <svg viewBox="0 0 46 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
   <rect x="4" y="2" width="40" height="5" rx="2.5" fill="#C8A24A"/>
@@ -948,9 +959,7 @@
 </svg>
       </div>
 
-      <div class="dateline" id="dateline-content">
-        <!-- rendered from data -->
-      </div>
+      <div class="dateline" id="dateline-content"><!-- estatico:dateline --><div>Edición N.º 232 · <strong>27 de noviembre, 2026</strong></div><div class="tags"><span class="chip">Chile</span><span class="chip">Venezuela</span><span class="chip">Argentina</span><span class="chip">EE.UU.</span></div><!-- /estatico:dateline --></div>
       <div class="ind-strip" id="indicators-strip" hidden></div>
     </div>
   </section>
@@ -964,9 +973,7 @@
         <p class="section-sub">Cada semana, una noticia encabeza la cápsula: la cifra oficial, de dónde sale y qué cambia.</p>
       </div>
 
-      <article class="front-card" id="front-card-content">
-        <!-- rendered from data -->
-      </article>
+      <article class="front-card" id="front-card-content"><!-- estatico:portada --><div class="front-topline"><div class="front-mark"><svg viewBox="0 0 46 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect x="4" y="2" width="40" height="5" rx="2.5" fill="#C8A24A"/><rect x="4" y="61" width="40" height="5" rx="2.5" fill="#C8A24A"/><path d="M8 7 L40 7 L24 34 L40 61 L8 61 L24 34 Z" fill="none" stroke="#C8A24A" stroke-width="2.5" stroke-linejoin="round"/><path d="M11 9 L37 9 L24 30 Z" fill="#F1E7D6"/><rect x="23" y="32" width="2" height="6" fill="#F1E7D6" opacity="0.85"/><path d="M15 59 L33 59 L24 47 Z" fill="#F1E7D6"/></svg> 5 min. de economía</div><div class="front-index">01 / 10</div></div><span class="tag-pill">Chile</span><h3 class="front-headline"><a href="ediciones/232/">El desempleo llega a 10%, su nivel más alto en cinco años</a></h3><p class="front-body">El INE informó este viernes que la tasa de desocupación fue de 10% en el trimestre agosto–octubre, 1,6 puntos más que hace un año y la cifra más alta desde 2021. El desempleo de las mujeres llegó a 10,7% y el de los hombres a 9,4%; en la Región Metropolitana fue de 10,5%. Los ocupados cayeron 0,4% en doce meses, con las mayores bajas en información y comunicaciones (−18,9%) e industria (−4,7%), y la informalidad subió a 27%.</p><div class="front-rule"></div><div class="front-stat"><span class="num">10%</span><span class="arrow">↑</span></div><p class="front-stat-label">Desocupación · trimestre ago–oct 2026 (+1,6 pp en 12 meses)</p><div class="front-analysis"><span class="label">Breve lectura</span><p>Con uno de cada diez chilenos buscando trabajo sin encontrarlo, negociar un aumento o cambiarse de empleo se vuelve más difícil. Si tienes trabajo, es buen momento para armar o reforzar un fondo de emergencia de al menos tres meses de gastos. Si estás buscando, revisa si cumples los requisitos para el Seguro de Cesantía y la Bolsa Nacional de Empleo.</p></div><div class="front-footer"><span>Fuente: INE vía BioBioChile</span><span>27 nov 2026</span></div><!-- /estatico:portada --></article>
       <div class="share-bar" id="edition-share"></div>
       <div class="ed-video" id="edition-video" hidden></div>
     </div>
@@ -996,9 +1003,7 @@
         <p class="section-sub">Ninguna edición se pierde. Elige una fecha para volver a verla completa.</p>
       </div>
 
-      <div class="archive-list" id="archive-list">
-        <!-- rendered from data -->
-      </div>
+      <div class="archive-list" id="archive-list"><!-- estatico:archivo --><a class="archive-item" href="ediciones/232/"><div class="archive-item-left"><span class="archive-num">Edición N.º 232</span><span class="archive-headline">El desempleo llega a 10%, su nivel más alto en cinco años</span></div><span class="archive-date">27 de noviembre, 2026</span></a><a class="archive-item" href="ediciones/231/"><div class="archive-item-left"><span class="archive-num">Edición N.º 231</span><span class="archive-headline">El costo de la vida pasa a ser la principal preocupación de los chilenos</span></div><span class="archive-date">23 de noviembre, 2026</span></a><a class="archive-item" href="ediciones/230/"><div class="archive-item-left"><span class="archive-num">Edición N.º 230</span><span class="archive-headline">La economía chilena cae 1,1% en el tercer trimestre y el año podría cerrar en negativo</span></div><span class="archive-date">20 de noviembre, 2026</span></a><a class="archive-item" href="ediciones/229/"><div class="archive-item-left"><span class="archive-num">Edición N.º 229</span><span class="archive-headline">El acuerdo con camioneros costará US$700 millones</span></div><span class="archive-date">17 de noviembre, 2026</span></a><a class="archive-item" href="ediciones/228/"><div class="archive-item-left"><span class="archive-num">Edición N.º 228</span><span class="archive-headline">Hacienda reconoce por primera vez que Chile está en recesión técnica</span></div><span class="archive-date">16 de noviembre, 2026</span></a><a class="archive-item" href="ediciones/227/"><div class="archive-item-left"><span class="archive-num">Edición N.º 227</span><span class="archive-headline">El mercado ya proyecta crecimiento cero para Chile en 2026</span></div><span class="archive-date">11 de noviembre, 2026</span></a><a class="archive-item" href="ediciones/226/"><div class="archive-item-left"><span class="archive-num">Edición N.º 226</span><span class="archive-headline">El cobre cae a su nivel más bajo desde julio por las dudas sobre la inteligencia artificial</span></div><span class="archive-date">9 de noviembre, 2026</span></a><a class="archive-item" href="ediciones/225/"><div class="archive-item-left"><span class="archive-num">Edición N.º 225</span><span class="archive-headline">El cobre cae a US$6,40 la libra y suben los inventarios en Londres</span></div><span class="archive-date">4 de noviembre, 2026</span></a><a class="archive-item" href="ediciones/224/"><div class="archive-item-left"><span class="archive-num">Edición N.º 224</span><span class="archive-headline">La producción de cobre de Chile cae 15,1% en septiembre</span></div><span class="archive-date">2 de noviembre, 2026</span></a><a class="archive-item" href="ediciones/223/"><div class="archive-item-left"><span class="archive-num">Edición N.º 223</span><span class="archive-headline">El desempleo en Chile sube a 9,8%, su nivel más alto en cinco años</span></div><span class="archive-date">30 de octubre, 2026</span></a><a class="archive-item" href="ediciones/222/"><div class="archive-item-left"><span class="archive-num">Edición N.º 222</span><span class="archive-headline">El Banco Central mantiene la tasa en 4,5% y advierte más riesgo de inflación</span></div><span class="archive-date">28 de octubre, 2026</span></a><a class="archive-item" href="ediciones/221/"><div class="archive-item-left"><span class="archive-num">Edición N.º 221</span><span class="archive-headline">El desempleo en Chile sube a 9,6%, su nivel más alto desde 2021</span></div><span class="archive-date">24 de octubre, 2026</span></a><a class="archive-item" href="ediciones/220/"><div class="archive-item-left"><span class="archive-num">Edición N.º 220</span><span class="archive-headline">El FMI recorta con fuerza el crecimiento de Chile: 0,6% en 2026</span></div><span class="archive-date">21 de octubre, 2026</span></a><a class="archive-item" href="ediciones/219/"><div class="archive-item-left"><span class="archive-num">Edición N.º 219</span><span class="archive-headline">La inflación en Chile sube a 4,1% y se aleja de la meta del Banco Central</span></div><span class="archive-date">16 de octubre, 2026</span></a><a class="archive-item" href="ediciones/218/"><div class="archive-item-left"><span class="archive-num">Edición N.º 218</span><span class="archive-headline">La sorpresa electoral en Brasil lleva la Bolsa a un récord histórico</span></div><span class="archive-date">8 de octubre, 2026</span></a><a class="archive-item" href="ediciones/217/"><div class="archive-item-left"><span class="archive-num">Edición N.º 217</span><span class="archive-headline">El Banco Central de Chile recorta a la mitad su proyección de crecimiento</span></div><span class="archive-date">28 de septiembre, 2026</span></a><a class="archive-item" href="ediciones/216/"><div class="archive-item-left"><span class="archive-num">Edición N.º 216</span><span class="archive-headline">El cobre toca máximos históricos en 2026</span></div><span class="archive-date">22 de septiembre, 2026</span></a><a class="archive-item" href="ediciones/215/"><div class="archive-item-left"><span class="archive-num">Edición N.º 215</span><span class="archive-headline">Chile ajusta su proyección de crecimiento a 1% para 2026</span></div><span class="archive-date">31 de agosto, 2026</span></a><!-- /estatico:archivo --></div>
     </div>
   </section>
 
@@ -2764,9 +2769,15 @@
   }
 
   // Titular de la edición dentro de la portada principal (solo celular y tablet, ver CSS .hero-lead)
+  // En computador la misma tarjeta va en la columna derecha (#hero-lead-aside) en lugar del reloj de arena
   function renderHeroLead(ed){
-    var el = document.getElementById('hero-lead');
-    if (!el) return;
+    ['hero-lead', 'hero-lead-aside'].forEach(function(id){
+      var el = document.getElementById(id);
+      if (el) fillHeroLead(el, ed);
+    });
+  }
+
+  function fillHeroLead(el, ed){
     var p = ed.portada;
     if (!p || !p.headline){ el.hidden = true; el.innerHTML = ''; return; }
     var st = p.stat || {};
