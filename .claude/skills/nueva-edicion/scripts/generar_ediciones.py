@@ -342,8 +342,71 @@ def llms(eds):
     return "\n".join(out)
 
 
+# ---------- portada sin JavaScript ----------
+# La portada se dibuja con JavaScript; Google y los asistentes de IA que no lo ejecutan veían una página
+# casi vacía. Esto deja escrito en index.html el titular de la última edición, su portada y el archivo
+# con enlaces a ediciones/<N>/. Al cargar, el JavaScript reemplaza estos bloques con la versión interactiva.
+
+def _bloque(h, nombre, contenido):
+    patron = re.compile(r"(<!-- estatico:%s -->).*?(<!-- /estatico:%s -->)" % (nombre, nombre), re.S)
+    if not patron.search(h):
+        sys.exit(f"ERROR: index.html no tiene los marcadores <!-- estatico:{nombre} -->")
+    return patron.sub(lambda m: m.group(1) + contenido + m.group(2), h, count=1)
+
+
+def portada_estatica(h, eds):
+    ed = eds[0]
+    p = ed["portada"]
+    st = p.get("stat") or {}
+    flecha = FLECHA.get(st.get("direction"), "↑")
+
+    # tarjetas del titular en la primera pantalla (celular y computador)
+    tarjeta = (f'<span class="hl-kicker">Edición N.º {e(ed["number"])} · {e(p.get("tag", ""))}</span>'
+               f'<span class="hl-title">{e(p["headline"])}</span>'
+               + (f'<span class="hl-stat"><b>{e(st["value"])}</b> <i aria-hidden="true">{flecha}</i></span>'
+                  if st.get("value") else "")
+               + '<span class="hl-more">Leer la edición →</span>')
+    for cls, id_ in (("hero-lead", "hero-lead"), ("hero-lead hero-lead-aside", "hero-lead-aside")):
+        patron = re.compile(r'<a class="%s" id="%s" href="#portada"[^>]*>.*?</a>' % (cls, id_), re.S)
+        if not patron.search(h):
+            sys.exit(f'ERROR: index.html no tiene <a id="{id_}">')
+        h = patron.sub(lambda m: f'<a class="{cls}" id="{id_}" href="#portada">{tarjeta}</a>', h, count=1)
+
+    chips = "".join(f'<span class="chip">{e(t)}</span>' for t in ed.get("tags") or [])
+    h = _bloque(h, "dateline", f'<div>Edición N.º {e(ed["number"])} · <strong>{e(ed["date"])}</strong></div>'
+                               f'<div class="tags">{chips}</div>')
+
+    m = re.search(r"var HOURGLASS_SMALL = '(.*?)';", h)
+    reloj = m.group(1) if m else ""
+    cifra = (f'<div class="front-stat"><span class="num">{e(st["value"])}</span><span class="arrow">{flecha}</span></div>'
+             f'<p class="front-stat-label">{e(st.get("label"))}</p>') if st.get("value") else ""
+    lectura = (f'<div class="front-analysis"><span class="label">Breve lectura</span><p>{e(p["analysis"])}</p></div>'
+               if p.get("analysis") else "")
+    h = _bloque(h, "portada",
+                f'<div class="front-topline"><div class="front-mark">{reloj} 5 min. de economía</div>'
+                f'<div class="front-index">{e(p.get("index", ""))}</div></div>'
+                f'<span class="tag-pill">{e(p.get("tag"))}</span>'
+                f'<h3 class="front-headline"><a href="ediciones/{ed["number"]}/">{e(p["headline"])}</a></h3>'
+                f'<p class="front-body">{e(p.get("body"))}</p><div class="front-rule"></div>{cifra}{lectura}'
+                f'<div class="front-footer"><span>Fuente: {e(p.get("source"))}</span><span>{e(p.get("date"))}</span></div>')
+
+    h = _bloque(h, "archivo", "".join(
+        f'<a class="archive-item" href="ediciones/{x["number"]}/"><div class="archive-item-left">'
+        f'<span class="archive-num">Edición N.º {e(x["number"])}</span>'
+        f'<span class="archive-headline">{e(x["portada"]["headline"])}</span></div>'
+        f'<span class="archive-date">{e(x["date"])}</span></a>' for x in eds))
+    return h
+
+
 def main():
     eds = cargar()
+    # primero la portada: el validador exige que las páginas de edición no sean más viejas que index.html
+    ruta = os.path.join(RAIZ, "index.html")
+    h = open(ruta, encoding="utf-8").read()
+    nuevo = portada_estatica(h, eds)
+    if nuevo != h:
+        with open(ruta, "w", encoding="utf-8") as f:
+            f.write(nuevo)
     for i, ed in enumerate(eds):
         carpeta = os.path.join(RAIZ, "ediciones", str(ed["number"]))
         os.makedirs(carpeta, exist_ok=True)
@@ -356,7 +419,7 @@ def main():
         f.write(sitemap(eds))
     with open(os.path.join(RAIZ, "llms.txt"), "w", encoding="utf-8") as f:
         f.write(llms(eds))
-    print(f"{len(eds)} páginas en ediciones/; sitemap.xml y llms.txt actualizados")
+    print(f"{len(eds)} páginas en ediciones/; portada sin JavaScript, sitemap.xml y llms.txt actualizados")
     return 0
 
 
