@@ -1,6 +1,297 @@
 {
   "editions": [
     {
+      "number": 227,
+      "destacado": {
+        "capsula": 10,
+        "kicker": "Destacado · 1958–2026",
+        "titulo": "68 aniversario de FACES‑ULA",
+        "lema": "¡Todos somos FACES!",
+        "texto": "Semana aniversario del 16 al 21 de noviembre: programación completa, ponencia del Día del Economista y conexión en línea.",
+        "imagen": "5min-economia-faces68-portada.jpg",
+        "alt": "Emblema 68 aniversario ULA FACES 1958–2026 · ¡Todos somos FACES!"
+      },
+      "date": "11 de noviembre, 2026",
+      "tags": [
+        "Chile",
+        "Venezuela",
+        "Colombia",
+        "EE.UU.",
+        "India",
+        "Global"
+      ],
+      "portada": {
+        "tag": "Chile",
+        "body": "La Encuesta de Expectativas Económicas de noviembre del Banco Central muestra que los especialistas esperan que el PIB crezca 0% este año, desde 0,2% en la encuesta de octubre y 2,5% en marzo. Sin la minería, la economía crecería 0,9%. Las proyecciones de otros organismos tampoco son mucho mejores: el FMI estima 0,6%, la Cepal 0,2% y el Banco Mundial 0,8%.",
+        "stat": {
+          "value": "0%",
+          "direction": "down",
+          "label": "PIB 2026 esperado · Encuesta de Expectativas (oct: 0,2%)"
+        },
+        "source": "Banco Central de Chile / BioBioChile",
+        "date": "10 nov 2026",
+        "analysis": "Que el mercado espere crecimiento cero significa que el año cerraría prácticamente igual que el anterior, con la inflación todavía en 4,5%. Para ti, eso suele traducirse en menos contrataciones, reajustes más moderados y más cuidado de los bancos al prestar. Es buen momento para revisar el presupuesto y armar un colchón de ahorro, aunque sea pequeño.",
+        "headline": "El mercado ya proyecta crecimiento cero para Chile en 2026",
+        "index": "01 / 12"
+      },
+      "capsulas": [
+        {
+          "tag": "Chile",
+          "type": "stat",
+          "title": "El mercado ya proyecta crecimiento cero para Chile en 2026",
+          "body": "La Encuesta de Expectativas Económicas de noviembre del Banco Central muestra que los especialistas esperan que el PIB crezca 0% este año, desde 0,2% en la encuesta de octubre y 2,5% en marzo. Sin la minería, la economía crecería 0,9%. Las proyecciones de otros organismos tampoco son mucho mejores: el FMI estima 0,6%, la Cepal 0,2% y el Banco Mundial 0,8%.",
+          "stat": {
+            "value": "0%",
+            "direction": "down",
+            "label": "PIB 2026 esperado · Encuesta de Expectativas (oct: 0,2%)"
+          },
+          "source": "Banco Central de Chile / BioBioChile",
+          "date": "10 nov 2026",
+          "analysis": "Que el mercado espere crecimiento cero significa que el año cerraría prácticamente igual que el anterior, con la inflación todavía en 4,5%. Para ti, eso suele traducirse en menos contrataciones, reajustes más moderados y más cuidado de los bancos al prestar. Es buen momento para revisar el presupuesto y armar un colchón de ahorro, aunque sea pequeño.",
+          "index": "01/12"
+        },
+        {
+          "tag": "Chile",
+          "type": "stat",
+          "title": "El dólar salta $13 y cierra en $984,6 tras la inflación de EE.UU.",
+          "body": "El dólar subió $13,4 el martes y cerró en $984,6 en las pantallas de Bloomberg, según el Diario Financiero; durante el día llegó a tocar $986,15. El alza se explicó por el dato de inflación de EE.UU., mayor a lo esperado, que reforzó las apuestas a un alza de tasas de la Reserva Federal en diciembre. El cobre, en tanto, retrocedía cerca de 1%. El miércoles 11 abrió en torno a $983,58, casi sin cambios.",
+          "stat": {
+            "value": "$984,6",
+            "direction": "up",
+            "label": "Dólar en Chile · cierre 10 nov 2026 (+$13,4)"
+          },
+          "source": "Diario Financiero / BioBioChile / Infobae",
+          "date": "10 nov 2026",
+          "analysis": "Cuando EE.UU. sube sus tasas o se espera que lo haga, el dinero busca el dólar y nuestro peso se debilita. Eso encarece lo importado: tecnología, viajes y, con algo de rezago, los combustibles. Si tienes que comprar dólares, conviene hacerlo de a poco y no todo en un día de alza fuerte.",
+          "index": "02/12"
+        },
+        {
+          "tag": "Venezuela",
+          "type": "stat",
+          "title": "El dólar oficial supera los Bs. 900 por primera vez",
+          "body": "El Banco Central de Venezuela fijó la tasa oficial para este miércoles 11 de noviembre en Bs. 901,62 por dólar, 0,26% más que la jornada anterior. En lo que va de 2026 acumula un alza de 202,4%, y frente a hace un año sube 290,2%. El euro oficial quedó en Bs. 1.007,96.",
+          "stat": {
+            "value": "Bs. 901,62",
+            "direction": "up",
+            "label": "Tasa oficial BCV · 11 nov 2026 (+202,4% en el año)"
+          },
+          "source": "BCV / Finanzas Digital / AVN",
+          "date": "11 nov 2026",
+          "analysis": "Pasar la barrera de los 900 es sobre todo simbólico, pero confirma que el bolívar sigue perdiendo valor casi todos los días. Como muchos precios se fijan con esta tasa, tu sueldo en bolívares rinde menos cada semana. Si puedes, adelanta las compras grandes y evita dejar bolívares quietos.",
+          "index": "03/12"
+        },
+        {
+          "tag": "Venezuela",
+          "type": "stat",
+          "title": "Ecoanalítica proyecta que Venezuela crecerá 13,7% en 2027",
+          "body": "La firma Ecoanalítica, dirigida por Alejandro Grisanti, estima que la economía venezolana crecerá 13,7% el próximo año gracias al impulso petrolero, y que la inflación bajará de 275,7% al cierre de 2026 a 67,2% en 2027. La producción de petróleo ronda hoy 1,2 millones de barriles diarios. La firma advierte que el déficit eléctrico es el principal cuello de botella: la oferta difícilmente supera los 13.000 MW frente a una demanda de más de 15.000 MW.",
+          "stat": {
+            "value": "13,7%",
+            "direction": "up",
+            "label": "Crecimiento proyectado del PIB 2027 · Ecoanalítica"
+          },
+          "source": "Ecoanalítica / Infobae",
+          "date": "10 nov 2026",
+          "analysis": "Es una proyección optimista, pero depende de que el petróleo siga fluyendo y de que haya electricidad suficiente para producir. Una inflación de 67% seguiría siendo muy alta, aunque sería mucho menor que la de este año. Para tu bolsillo, la clave será si ese crecimiento se nota en empleos y sueldos, no solo en las cifras.",
+          "index": "04/12"
+        },
+        {
+          "tag": "Colombia",
+          "type": "stat",
+          "title": "La inflación en Colombia no cede y llega a 6,30% en octubre",
+          "body": "El DANE informó que los precios subieron 0,20% en octubre y que la inflación anual quedó en 6,30%, frente a 6,29% en septiembre y 5,51% hace un año. La papa subió 8,25% en el mes y 98% en doce meses, y restaurantes y hoteles fue la división con mayor alza anual (9,39%). El Banco de la República mantiene su tasa en 12,25%, con una meta de inflación de 3%.",
+          "stat": {
+            "value": "6,30%",
+            "direction": "up",
+            "label": "Inflación anual de Colombia · octubre 2026"
+          },
+          "source": "DANE / Semana / Infobae",
+          "date": "9 nov 2026",
+          "analysis": "Con la inflación al doble de la meta, el Banco de la República difícilmente bajará su tasa pronto, así que el crédito seguirá caro. Este dato también pesa en la negociación del salario mínimo de 2027, que se define a fines de noviembre. Que la papa casi duplique su precio en un año muestra cuánto pesa el clima en la canasta.",
+          "index": "05/12"
+        },
+        {
+          "tag": "EE.UU.",
+          "type": "stat",
+          "title": "La inflación en EE.UU. sube 0,4% en octubre, más de lo esperado",
+          "body": "El índice de precios al consumidor subió 0,4% en octubre, sobre el 0,3% que esperaba el mercado; la inflación subyacente avanzó 0,3% por tercer mes seguido. No hay dato anual porque en octubre de 2025 no se recogieron precios por el cierre del Gobierno; el último dato anual, de septiembre, fue 3,7%. El rendimiento del bono del Tesoro a 10 años subió de 4,863% a 4,993%.",
+          "stat": {
+            "value": "+0,4%",
+            "direction": "up",
+            "label": "IPC de EE.UU. · variación mensual de octubre (esperado: 0,3%)"
+          },
+          "source": "BLS / Europa Press / Infobae",
+          "date": "10 nov 2026",
+          "analysis": "Este dato aumenta las posibilidades de que la Reserva Federal suba su tasa en su reunión del 8 y 9 de diciembre. Cuando eso pasa, el dólar se fortalece en todo el mundo, como se vio ayer en Chile. Para Latinoamérica significa crédito más caro y monedas bajo presión.",
+          "index": "06/12"
+        },
+        {
+          "tag": "India",
+          "type": "stat",
+          "title": "La inflación en India rondaría 6% en octubre, el techo del banco central",
+          "body": "India publica este jueves 12 de noviembre su inflación de octubre, y los economistas consultados por Informist esperan cerca de 6%, frente a 5,54% en septiembre; Bloomberg Economics estima 6,1%. Sería el límite superior del rango de tolerancia del Banco de la Reserva de la India (2% a 6%). La presión viene de los alimentos, afectados por un monzón con lluvias deficientes, y del petróleo caro de los últimos meses.",
+          "stat": {
+            "value": "6%",
+            "direction": "up",
+            "label": "Inflación esperada de octubre · se publica el 12 nov (sept.: 5,54%)"
+          },
+          "source": "Business Today / Business Standard",
+          "date": "11 nov 2026",
+          "analysis": "India es la economía grande que más crece en el mundo y un comprador creciente de materias primas. Si su inflación toca el techo, su banco central seguiría subiendo la tasa, algo que los analistas ya esperan para diciembre. Es otra señal de que el petróleo caro de este año todavía se está colando en los precios en todas partes.",
+          "index": "07/12"
+        },
+        {
+          "tag": "Global",
+          "type": "stat",
+          "title": "Las exportaciones de China crecen 28,7% en octubre",
+          "body": "Según la Administración General de Aduanas, las exportaciones chinas crecieron 28,7% interanual en octubre, medidas en yuanes, hasta unos US$418.248 millones. Las importaciones subieron aún más, 34,7%, hasta US$311.416 millones. El superávit comercial del mes llegó a unos US$106.831 millones.",
+          "stat": {
+            "value": "+28,7%",
+            "direction": "up",
+            "label": "Exportaciones de China · octubre 2026, interanual"
+          },
+          "source": "Aduanas de China / EFE / Infobae",
+          "date": "10 nov 2026",
+          "analysis": "China es el principal comprador del cobre chileno y un socio clave de toda la región. Que sus importaciones crezcan con tanta fuerza es una buena señal para quienes le venden materias primas. Al mismo tiempo, un superávit tan grande puede avivar las tensiones comerciales con EE.UU. y Europa.",
+          "index": "08/12"
+        },
+        {
+          "index": "09/12",
+          "tag": "Infografía",
+          "type": "image",
+          "title": "¿Quién produce el cobre del mundo?",
+          "body": "Casi uno de cada cuatro kilos sale de Chile. Producción minera de 2025 por país y lo que el cobre significa para la economía chilena.",
+          "image": "5min-economia-infografia-cobre-mundo-web.jpg",
+          "alt": "Infografía: producción minera de cobre en 2025, en millones de toneladas. Chile 5,3 (23%), RD del Congo 3,2, Perú 2,7, China 1,8, Rusia 1,3, Estados Unidos 1,0, Zambia 0,94, Australia 0,73. Chile y Perú suman 35% del total mundial de 23 millones.",
+          "source": "USGS / Banco Central de Chile / Cochilco",
+          "date": "nov 2026"
+        },
+        {
+          "index": "10/12",
+          "tag": "Evento",
+          "type": "video",
+          "title": "FACES‑ULA celebra su 68 aniversario: esta es la programación",
+          "body": "La Facultad de Ciencias Económicas y Sociales de la Universidad de Los Andes (Mérida) celebra 68 años con una semana de actividades, del 16 al 21 de noviembre. El martes 17, Día del Economista, la ponencia central aborda el desafío de recuperar la industria de petróleo y gas en Venezuela.",
+          "video": "5min-economia-faces68-aniversario.mp4",
+          "poster": "5min-economia-faces68-portada.jpg",
+          "items": [
+            "Lunes 16 · 8:00 a.m. · Izado de la Bandera · Anfiteatro FACES",
+            "Lunes 16 · 9:00 a.m. · Misa de Acción de Gracias · Auditorio B",
+            "Lunes 16 · 10:30 a.m. · Reconocimiento a Estudiantes de Alto Rendimiento · Auditorio B",
+            "Martes 17 · 9:00 a.m. · Premiación del Concurso Adam Smith 250 · Auditorio B",
+            "Martes 17 · 10:30 a.m. · Ponencia Central, Día del Economista: «La Industria de Petróleo y Gas en Venezuela: El Desafío de una Recuperación Sostenida» · Auditorio B",
+            "Miércoles 18 · 10:00 a.m. · Trayectorias Compartidas: encuentro de profesores y egresados · Auditorio B",
+            "Jueves 19 y viernes 20 · Emprendimiento en Acción: un espacio para aprender, conectar y transformar ideas en oportunidades · Auditorio B",
+            "Sábado 21 · 8:00 a.m. · FACES FEST (punto de encuentro) · Estacionamiento FACES ULA"
+          ],
+          "note": "Conexión en línea: reunión 8404933847 · código Faces68",
+          "source": "FACES · Universidad de Los Andes",
+          "date": "16–21 nov 2026"
+        },
+        {
+          "index": "11/12",
+          "tag": "Sitios de interés",
+          "type": "links",
+          "title": "Visita estos sitios que te pueden interesar",
+          "body": "Las fuentes oficiales que usamos para armar las cápsulas. Entra y mira los datos de primera mano.",
+          "links": [
+            {
+              "name": "Banco Central de Chile",
+              "url": "https://www.bcentral.cl",
+              "note": "Tasa de política, PIB e IPoM"
+            },
+            {
+              "name": "INE Chile",
+              "url": "https://www.ine.gob.cl",
+              "note": "Empleo e inflación"
+            },
+            {
+              "name": "Superintendencia de Pensiones",
+              "url": "https://www.spensiones.cl",
+              "note": "Rentabilidad y comisiones de las AFP"
+            },
+            {
+              "name": "IPS / ChileAtiende",
+              "url": "https://www.ips.gob.cl",
+              "note": "Reforma de pensiones y PGU"
+            },
+            {
+              "name": "Cochilco",
+              "url": "https://www.cochilco.cl",
+              "note": "Cobre y minería"
+            },
+            {
+              "name": "CEPAL",
+              "url": "https://www.cepal.org",
+              "note": "Proyecciones de la región"
+            },
+            {
+              "name": "ICCO",
+              "url": "https://www.icco.org",
+              "note": "Precio y producción mundial de cacao"
+            },
+            {
+              "name": "Banco Central de Venezuela",
+              "url": "https://www.bcv.org.ve",
+              "note": "PIB e inflación"
+            },
+            {
+              "name": "FMI",
+              "url": "https://www.imf.org/es",
+              "note": "Pronósticos mundiales"
+            },
+            {
+              "name": "Reserva Federal",
+              "url": "https://www.federalreserve.gov",
+              "note": "Tasas de interés de EE.UU."
+            }
+          ],
+          "source": "5 min. de economía",
+          "date": "oct 2026"
+        },
+        {
+          "tag": "Cierre",
+          "type": "quote",
+          "quote": "No son las cosas las que nos perturban, sino las opiniones que tenemos sobre ellas.",
+          "author": "Epicteto",
+          "source_label": "Enquiridión, 5",
+          "source": "5 min. de economía",
+          "date": "11 nov 2026",
+          "index": "12/12"
+        }
+      ],
+      "indicators": {
+        "items": [
+          {
+            "label": "Dólar",
+            "value": "$984,6",
+            "note": "Cierre · 10 nov"
+          },
+          {
+            "label": "UF",
+            "value": "$41.309,19",
+            "note": "11 nov"
+          },
+          {
+            "label": "Bolívar (BCV)",
+            "value": "Bs. 901,62",
+            "note": "Oficial · 11 nov"
+          },
+          {
+            "label": "Cobre",
+            "value": "US$6,35/lb",
+            "note": "Contado LME · 10 nov"
+          },
+          {
+            "label": "Petróleo",
+            "value": "US$92,77",
+            "note": "Brent · 11 nov (intradía)"
+          }
+        ],
+        "source": "Fuentes: Diario Financiero/Bloomberg (dólar), SII (UF), Banco Central de Venezuela, Cochilco (cobre), Reuters vía La República (Brent)"
+      }
+    },
+    {
       "number": 226,
       "date": "9 de noviembre, 2026",
       "tags": [
