@@ -1,6 +1,268 @@
 {
   "editions": [
     {
+      "number": 230,
+      "date": "20 de noviembre, 2026",
+      "tags": [
+        "Chile",
+        "Venezuela",
+        "EE.UU.",
+        "Europa",
+        "Empresa",
+        "Inversión"
+      ],
+      "portada": {
+        "tag": "Chile",
+        "headline": "La economía chilena cae 1,1% en el tercer trimestre y el año podría cerrar en negativo",
+        "body": "Según las Cuentas Nacionales del Banco Central, publicadas el miércoles 18, el PIB de Chile cayó 1,1% entre julio y septiembre frente a un año antes, peor de lo que anticipaba el Imacec. La minería se desplomó 14,7%, la inversión en maquinaria y equipos bajó 10,1% y el consumo de los hogares creció apenas 0,7%. Economistas consultados por Emol ven \"altamente probable\" que 2026 cierre con caída: para terminar en 0%, el cuarto trimestre tendría que crecer más de 1,5%.",
+        "stat": {
+          "value": "−1,1%",
+          "direction": "down",
+          "label": "PIB de Chile · 3.er trimestre 2026 vs. 2025 (minería: −14,7%)"
+        },
+        "source": "Banco Central de Chile (Cuentas Nacionales) vía Emol / El Mostrador",
+        "date": "18 nov 2026",
+        "analysis": "Te lo cuento claro: cuando la economía retrocede, lo siguiente que suele resentirse es el empleo y luego las ventas del comercio. El golpe viene sobre todo de la minería, pero que el consumo casi no crezca dice que las familias ya están cuidando cada peso. Si puedes, prioriza tu fondo de emergencia antes que nuevas deudas.",
+        "index": "01 / 11"
+      },
+      "capsulas": [
+        {
+          "tag": "Chile",
+          "type": "stat",
+          "title": "La economía chilena cae 1,1% en el tercer trimestre y el año podría cerrar en negativo",
+          "body": "Según las Cuentas Nacionales del Banco Central, publicadas el miércoles 18, el PIB de Chile cayó 1,1% entre julio y septiembre frente a un año antes, peor de lo que anticipaba el Imacec. La minería se desplomó 14,7%, la inversión en maquinaria y equipos bajó 10,1% y el consumo de los hogares creció apenas 0,7%. Economistas consultados por Emol ven \"altamente probable\" que 2026 cierre con caída: para terminar en 0%, el cuarto trimestre tendría que crecer más de 1,5%.",
+          "stat": {
+            "value": "−1,1%",
+            "direction": "down",
+            "label": "PIB de Chile · 3.er trimestre 2026 vs. 2025 (minería: −14,7%)"
+          },
+          "source": "Banco Central de Chile (Cuentas Nacionales) vía Emol / El Mostrador",
+          "date": "18 nov 2026",
+          "analysis": "Te lo cuento claro: cuando la economía retrocede, lo siguiente que suele resentirse es el empleo y luego las ventas del comercio. El golpe viene sobre todo de la minería, pero que el consumo casi no crezca dice que las familias ya están cuidando cada peso. Si puedes, prioriza tu fondo de emergencia antes que nuevas deudas.",
+          "index": "01/11"
+        },
+        {
+          "tag": "Chile",
+          "type": "stat",
+          "title": "El dólar toca los $1.021, su nivel más alto desde julio de 2022",
+          "body": "El viernes 20 el dólar llegó a $1.021 en la Bolsa Electrónica de Chile, tras abrir en $1.019,40, y en la semana sube más de $24. Ya se acerca al récord de cierre de $1.051 de julio de 2022. Lo empujan las expectativas de nuevas alzas de tasas en EE.UU., la caída de Wall Street y el cobre: según Cochilco, la libra cerró la semana en US$5,55, con un desplome semanal de 10,1%, el peor en una década.",
+          "stat": {
+            "value": "$1.021",
+            "direction": "up",
+            "label": "Dólar en Chile · máximo del 20 nov 2026 (Bolsa Electrónica de Chile)"
+          },
+          "source": "El Mostrador / XTB (Bolsa Electrónica de Chile); Cochilco (cobre)",
+          "date": "20 nov 2026",
+          "analysis": "Con el dólar sobre $1.020, lo importado se encarece: tecnología, repuestos, pasajes y parte de los alimentos. Y como el cobre es nuestra principal fuente de dólares, una semana tan mala para el metal pesa directo en el peso. Si tienes gastos o deudas en dólares, planifícalos con este nivel en mente.",
+          "index": "02/11"
+        },
+        {
+          "tag": "Venezuela",
+          "type": "stat",
+          "title": "Las ventas de crudo venezolano a EE.UU. caen a 274.000 barriles diarios, su menor nivel del año",
+          "body": "Según datos preliminares de Bloomberg, las refinerías de EE.UU. han recibido en noviembre un promedio de 274.000 barriles diarios de crudo venezolano, el nivel más bajo de 2026 y muy lejos del máximo de 717.000 de junio. La principal razón es el flete: llevar un barril a EE.UU. llegó a costar US$14 en octubre, según Argus Media. La producción del país, según informó la presidenta encargada Delcy Rodríguez, está en 1.269.000 barriles diarios.",
+          "stat": {
+            "value": "274.000",
+            "direction": "down",
+            "label": "Barriles diarios exportados a EE.UU. en noviembre (junio: 717.000)"
+          },
+          "source": "Bloomberg vía Banca y Negocios / Confirmado; Noticiascol (producción)",
+          "date": "18–19 nov 2026",
+          "analysis": "El petróleo es la principal fuente de dólares de Venezuela, así que vender menos se termina notando en el tipo de cambio. Que el problema sea el costo del flete muestra que no basta con producir: también hay que llevar el crudo al cliente a buen precio. Vale la pena mirar si en diciembre los envíos se recuperan.",
+          "index": "03/11"
+        },
+        {
+          "tag": "Venezuela",
+          "type": "stat",
+          "title": "El dólar oficial llega a Bs. 918,77 y ya sube 208% en el año",
+          "body": "El Banco Central de Venezuela fijó la tasa oficial en Bs. 918,77 por dólar para el viernes 20, 0,11% más que el día anterior. Al 19 de noviembre, el dólar oficial acumulaba un alza de 207,8% en 2026. Según Cedice Libertad, la canasta de 61 bienes y servicios para una familia de tres personas en Caracas, Valencia y Maracaibo cuesta Bs. 879.226 al mes, casi US$991.",
+          "stat": {
+            "value": "Bs. 918,77",
+            "direction": "up",
+            "label": "Dólar oficial BCV · vigente 20 nov 2026 (+0,11%)"
+          },
+          "source": "Banco Central de Venezuela vía Finanzas Digital / Criptoinforme; Cedice Libertad vía Finanzas Digital",
+          "date": "19–20 nov 2026",
+          "analysis": "El dólar oficial sube cada día un poco, pero en el año ya triplicó su valor, y eso explica por qué el sueldo en bolívares rinde tan poco. Una canasta cercana a US$1.000 al mes es una cifra muy lejana para la mayoría de los ingresos. Convertir pronto lo que vas a gastar sigue siendo tu mejor defensa.",
+          "index": "04/11"
+        },
+        {
+          "tag": "EE.UU.",
+          "type": "stat",
+          "title": "La Fed se prepara para subir tasas: el mercado ve 92% de probabilidad de un alza en diciembre",
+          "body": "Las minutas de la reunión del 27 y 28 de octubre, publicadas el miércoles 18, muestran que casi todos los miembros de la Reserva Federal ven probable subir la tasa \"en los próximos meses\" para devolver la inflación a 2%; hoy está entre 3,75% y 4%. La decisión de mantenerla fue 10 a 2: Lisa Cook y Beth Hammack votaron por subir 0,25 puntos. Según CME FedWatch, el mercado asigna 92% de probabilidad a un alza en diciembre.",
+          "stat": {
+            "value": "92%",
+            "direction": "up",
+            "label": "Probabilidad de un alza de tasas de la Fed en diciembre (CME FedWatch)"
+          },
+          "source": "Reserva Federal (minutas) vía Emol / Bloomberg; CME FedWatch vía Reuters / Reporte Minero",
+          "date": "18 nov 2026",
+          "analysis": "Cuando la Fed sube tasas, el dólar se fortalece en todo el mundo, y eso explica buena parte de por qué hoy cuesta más de $1.000 en Chile. También encarece el crédito para países y empresas de la región que se endeudan en dólares. Lo que decida en diciembre se sentirá también en tu bolsillo.",
+          "index": "05/11"
+        },
+        {
+          "tag": "Europa",
+          "type": "stat",
+          "title": "La inflación de la zona euro sube a 4,0% en octubre, la más alta en tres años",
+          "body": "Eurostat confirmó el miércoles 18 que la inflación anual de la zona euro subió de 3,8% en septiembre a 4,0% en octubre. La energía fue el principal motor, con un aporte de 1,89 puntos, seguida de los servicios, con 1,55 puntos. La cifra duplica la meta de 2% del Banco Central Europeo.",
+          "stat": {
+            "value": "4,0%",
+            "direction": "up",
+            "label": "Inflación anual de la zona euro · octubre 2026 (septiembre: 3,8%)"
+          },
+          "source": "Eurostat",
+          "date": "18 nov 2026",
+          "analysis": "Europa es un gran comprador de lo que exporta Latinoamérica, y una inflación alta allá suele traer tasas más altas y menos consumo. Además, muestra que el alza de precios no es solo un problema de nuestra región: la energía cara se siente en todo el mundo. Es un recordatorio de que las tasas altas pueden durar más de lo esperado.",
+          "index": "06/11"
+        },
+        {
+          "tag": "Empresa",
+          "type": "stat",
+          "title": "Anthropic debuta en bolsa con la mayor salida a bolsa de la historia y su acción sube 17%",
+          "body": "La empresa de inteligencia artificial vendió 980 millones de acciones a US$83 cada una, sobre el rango de US$70 a US$78 que había estimado, y recaudó unos US$81.300 millones, más que los US$75.000 millones de SpaceX en junio. En su primer día en el Nasdaq, el jueves 19, la acción cerró en US$97,17, 17% sobre el precio de salida. Según sus documentos ante la SEC, sus ingresos de los primeros nueve meses del ejercicio llegaron a US$33.240 millones.",
+          "stat": {
+            "value": "+17%",
+            "direction": "up",
+            "label": "Alza de la acción de Anthropic en su debut, sobre el precio de US$83 (19 nov)"
+          },
+          "source": "La Nación / EFE vía Infobae; El CEO (cierre)",
+          "date": "18–19 nov 2026",
+          "analysis": "Una salida a bolsa de este tamaño muestra cuánto dinero está apostando el mundo a la inteligencia artificial, y esa inversión mueve empleos en centros de datos, chips y energía. Pero un buen primer día no garantiza el futuro de una acción: el mercado puede cambiar de ánimo rápido. Si tus ahorros están en fondos de acciones de EE.UU., es probable que ya tengas algo de este sector.",
+          "index": "07/11"
+        },
+        {
+          "tag": "Inversión",
+          "type": "stat",
+          "title": "El oro cae cerca de 9% en la semana: ¿sigue siendo un refugio?",
+          "body": "El oro bajaba el viernes 20 a US$3.543 la onza, 2,3% menos en el día, y se encamina a perder cerca de 9% en la semana, su nivel más bajo desde septiembre de 2025. Desde el inicio de la guerra entre EE.UU. e Irán, a fines de febrero, acumula una baja de más de un cuarto, según Bloomberg. La razón: con tasas más altas en EE.UU. y un dólar fuerte, ganan atractivo las inversiones que pagan intereses frente a un metal que no paga ninguno.",
+          "stat": {
+            "value": "US$3.543",
+            "direction": "down",
+            "label": "Oro por onza · 20 nov 2026 (−2,3% en el día; cerca de −9% en la semana)"
+          },
+          "source": "Moneycontrol vía Euribor.com.es; Reuters vía Reporte Minero; Bloomberg vía La República",
+          "date": "18–20 nov 2026",
+          "analysis": "El oro se considera un refugio, pero esta caída enseña que también puede bajar fuerte y por meses. No paga intereses, así que pierde atractivo cuando las tasas suben. Si lo tienes o lo estás mirando, piensa en él como una parte pequeña de tu ahorro de largo plazo, nunca como el lugar para tu fondo de emergencia.",
+          "index": "08/11"
+        },
+        {
+          "tag": "Infografía",
+          "type": "image",
+          "title": "¿Cuánto te cuestan los huevos del día?",
+          "body": "Cinco huevos y un cartón de 30 en seis países, medidos con el sueldo mínimo. Cinco huevos cuestan entre 15 y 20 minutos de trabajo en Uruguay, Colombia, Brasil y Chile; casi media hora en Argentina, y casi hora y media en Venezuela, donde con el salario legal de Bs. 130 no alcanza ni para uno.",
+          "image": "5min-economia-infografia-huevos-latam-web.jpg",
+          "alt": "Infografía: minutos de sueldo mínimo para comprar 5 huevos. Uruguay 15 min ($37, US$0,90), Colombia 16 min ($2.667, US$0,81), Brasil 19 min (R$2,92, US$0,50), Chile 20 min ($1.042, US$1,03), Argentina 29 min ($1.100, US$0,70) y Venezuela 1 h 24 min (US$1,17, Bs. 1.072). Un cartón de 30 cuesta entre 1 h 32 min de trabajo en Uruguay y 8 h 23 min en Venezuela, donde el salario legal de Bs. 130 alcanza para 0,6 huevos.",
+          "source": "Cálculos propios con precios de Crónica Uno, El Colombiano, Agronegocios, El Día, Mercado do Ovo y tiendas en línea; sueldos mínimos vigentes y tipos de cambio del 18–20 nov",
+          "date": "nov 2026",
+          "index": "09/11"
+        },
+        {
+          "tag": "Sitios de interés",
+          "type": "links",
+          "title": "Visita estos sitios que te pueden interesar",
+          "body": "Las fuentes oficiales que usamos para armar las cápsulas. Entra y mira los datos de primera mano.",
+          "links": [
+            {
+              "name": "Banco Central de Chile",
+              "url": "https://www.bcentral.cl",
+              "note": "PIB, dólar observado e IPoM"
+            },
+            {
+              "name": "INE Chile",
+              "url": "https://www.ine.gob.cl",
+              "note": "Empleo e inflación"
+            },
+            {
+              "name": "Cochilco",
+              "url": "https://www.cochilco.cl",
+              "note": "Cobre y minería"
+            },
+            {
+              "name": "Banco Central de Venezuela",
+              "url": "https://www.bcv.org.ve",
+              "note": "Tipo de cambio y PIB"
+            },
+            {
+              "name": "INDEC",
+              "url": "https://www.indec.gob.ar",
+              "note": "Inflación de Argentina"
+            },
+            {
+              "name": "BCRP",
+              "url": "https://www.bcrp.gob.pe",
+              "note": "Economía de Perú"
+            },
+            {
+              "name": "FMI",
+              "url": "https://www.imf.org/es",
+              "note": "Proyecciones mundiales"
+            },
+            {
+              "name": "BLS",
+              "url": "https://www.bls.gov",
+              "note": "Precios y empleo en EE.UU."
+            },
+            {
+              "name": "FAA",
+              "url": "https://www.faa.gov",
+              "note": "Estado de los vuelos en EE.UU."
+            },
+            {
+              "name": "Reserva Federal",
+              "url": "https://www.federalreserve.gov",
+              "note": "Tasas de interés de EE.UU."
+            }
+          ],
+          "source": "5 min. de economía",
+          "date": "nov 2026",
+          "index": "10/11"
+        },
+        {
+          "tag": "Cierre",
+          "type": "quote",
+          "quote": "Sé como el promontorio contra el que rompen sin cesar las olas: permanece firme, y a su alrededor se calma el agua agitada.",
+          "author": "Marco Aurelio",
+          "source_label": "Meditaciones, IV, 49",
+          "source": "5 min. de economía",
+          "date": "20 nov 2026",
+          "index": "11/11"
+        }
+      ],
+      "indicators": {
+        "items": [
+          {
+            "label": "Dólar",
+            "value": "$1.021",
+            "note": "Máximo · 20 nov"
+          },
+          {
+            "label": "UF",
+            "value": "$41.371,05",
+            "note": "20 nov"
+          },
+          {
+            "label": "Bolívar (BCV)",
+            "value": "Bs. 918,77",
+            "note": "Oficial · 20 nov"
+          },
+          {
+            "label": "Cobre",
+            "value": "US$5,55/lb",
+            "note": "Cochilco · 20 nov"
+          },
+          {
+            "label": "Petróleo",
+            "value": "US$89,93",
+            "note": "Brent · 20 nov (mañana)"
+          }
+        ],
+        "source": "Fuentes: El Mostrador con datos de la Bolsa Electrónica de Chile (dólar), SII (UF), Banco Central de Venezuela vía Finanzas Digital (bolívar), Cochilco (cobre), The Officer (Brent)"
+      },
+      "video": "5min-economia-230-resumen.mp4",
+      "videoPoster": "5min-economia-230-video-portada.jpg"
+    },
+    {
       "number": 229,
       "date": "17 de noviembre, 2026",
       "tags": [
